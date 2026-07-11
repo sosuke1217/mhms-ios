@@ -1,0 +1,360 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D87D0144CF7AB7FFC4045337 /* AppSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E6B45EA7649242E916FE127 /* AppSession.swift */; };
+		EFF54D5BCDA97CD2FE42EAD1 /* MHMSReferenceApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30E0C5B1E47FE90FEDB9031C /* MHMSReferenceApp.swift */; };
+		67A5C5D7714A3C6B6A0B9879 /* ReachResultBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F484B59DCAC018F7F658250 /* ReachResultBuilder.swift */; };
+		A1B2C3D4E5F60718293A4B5C /* ReachResultSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2C3D4E5F60718293A4B5C6D /* ReachResultSummary.swift */; };
+		56A82C12D6A156F1E3EAFC8A /* ReachScoringEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99FAB6CCF5AEC223F1B1A1B /* ReachScoringEngine.swift */; };
+		395EF83549CDFB27305CB19E /* ReachFrameValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB2FE97FEEEE8A0674779638 /* ReachFrameValidator.swift */; };
+		6E8FC513887464241963FAFF /* ReachMeasurementEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09D7D9B3CF82BD561D9A14F6 /* ReachMeasurementEngine.swift */; };
+		0DE8A7D40ECB90E9B473BB9D /* ReachMetricEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D02C7FB22B4F8F03B378899 /* ReachMetricEngine.swift */; };
+		FF2185445BBF2C6F4AB4A002 /* ReachFrameValidation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C5D9D3AECDA05AD381BF060 /* ReachFrameValidation.swift */; };
+		D4CB89E6AE24A551E4263CBF /* ReachSide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1731AFA6F6E8E5B0545E8787 /* ReachSide.swift */; };
+		A7E57576BBB9983AE07AC9AC /* ReachRuleEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A74966C4F176DE325E31EE7 /* ReachRuleEngine.swift */; };
+		788BFEEA68EC54BB81F3B13E /* ConfidenceAggregator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C23973FF5C25836343F7BF6 /* ConfidenceAggregator.swift */; };
+		D94FF69F844B6C744282CE52 /* MHMSJSONExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 251B5980B3157964E95015A3 /* MHMSJSONExporter.swift */; };
+		1F0EC6D1E95CC265DAD819D5 /* AngleMath.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6389D0F99EEC31150CFBD946 /* AngleMath.swift */; };
+		820ECC4517F26C2614583BD9 /* CoordinateNormalizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9304345260BC300C217ECAAE /* CoordinateNormalizer.swift */; };
+		03F9456391E6788C93E35C71 /* MHMSAssessmentResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68C517CF3C96903E450E074D /* MHMSAssessmentResult.swift */; };
+		014EA1B6A183C2A608E8E90C /* MHMSConfidenceResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8D61C25053FA512CA0E6E81 /* MHMSConfidenceResult.swift */; };
+		731638527940BE29ED1FAAAF /* MHMSConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88AF28518D83ED24EC46AE2A /* MHMSConstants.swift */; };
+		090F4C72F672EA3AD29E6369 /* MHMSFrame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B12CF6963BE19B9C604E4F3 /* MHMSFrame.swift */; };
+		551EEEAA1FB4A8607D12A57C /* MHMSLandmark.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7585BACA975B35763F86349A /* MHMSLandmark.swift */; };
+		5F4CEEAC3A4A283300624843 /* MHMSLandmarkID.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5D623AE9B9448DA8DB086FE /* MHMSLandmarkID.swift */; };
+		AD2D0D50605436A2A5A9CA43 /* MHMSLandmarkSet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E3D40A9FE15DD689C5D6E15 /* MHMSLandmarkSet.swift */; };
+		FB8E23665839001167FFEB8B /* MHMSMeasurement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9755863E456E7261CEE8C46F /* MHMSMeasurement.swift */; };
+		2902DFC8E1D6BB40642B649E /* MHMSMetricResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = 376C5C20210A75A9B456A66B /* MHMSMetricResult.swift */; };
+		51D2DA062411F8706A1B6E02 /* MHMSPoint2D.swift in Sources */ = {isa = PBXBuildFile; fileRef = 964905787C92503C5DBF9F83 /* MHMSPoint2D.swift */; };
+		2BE89770CDC9F90651555D2C /* MHMSProtocolMetadata.swift in Sources */ = {isa = PBXBuildFile; fileRef = 554CF87296CD1B0DE61FC086 /* MHMSProtocolMetadata.swift */; };
+		CFF6C56EF86A3F7C1CC6E103 /* CaptureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EF60446C6B4850528635392 /* CaptureView.swift */; };
+		A660BA80E096BE3C8D7C9FD6 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39FF756A0A2430314915D36F /* HomeView.swift */; };
+		218D225546FCA80FCA075342 /* ResultsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65BCE74D0B8753D9C9D56185 /* ResultsView.swift */; };
+		DDB28B92EB0CC8A02F89937D /* ReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D7BD755837AA9150E741FC3 /* ReviewView.swift */; };
+		4C6A42A655CC57504AE1F7C0 /* ReachLandmarkMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51B10B0A5698B4C320E8A2E5 /* ReachLandmarkMapper.swift */; };
+		A287C2432320F91EDF7DA977 /* VisionJointName.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AF2F734A1DF34DACB68BD46 /* VisionJointName.swift */; };
+		1F69BC353CBC002B7321476D /* LandmarkOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3EB28A5590CC1EC9BDEB275 /* LandmarkOverlayView.swift */; };
+		C65A78F08B2B42805379AB7D /* VisionBodyPoseDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 261F700E7AAF86AF211A6F69 /* VisionBodyPoseDetector.swift */; };
+		6C09F65F9A2B380849488920 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 568C87ADE6195162FC52B0DB /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		84337AD8D27FCD69AF2C4FC2 /* MHMSReference.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MHMSReference.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3E6B45EA7649242E916FE127 /* AppSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/App/AppSession.swift"; sourceTree = SOURCE_ROOT; };
+		30E0C5B1E47FE90FEDB9031C /* MHMSReferenceApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/App/MHMSReferenceApp.swift"; sourceTree = SOURCE_ROOT; };
+		8F484B59DCAC018F7F658250 /* ReachResultBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/Assessments/Reach/Algorithms/ReachResultBuilder.swift"; sourceTree = SOURCE_ROOT; };
+		B2C3D4E5F60718293A4B5C6D /* ReachResultSummary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/Assessments/Reach/Presentation/ReachResultSummary.swift"; sourceTree = SOURCE_ROOT; };
+		F99FAB6CCF5AEC223F1B1A1B /* ReachScoringEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/Assessments/Reach/Algorithms/ReachScoringEngine.swift"; sourceTree = SOURCE_ROOT; };
+		EB2FE97FEEEE8A0674779638 /* ReachFrameValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/Assessments/Reach/Metrics/ReachFrameValidator.swift"; sourceTree = SOURCE_ROOT; };
+		09D7D9B3CF82BD561D9A14F6 /* ReachMeasurementEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/Assessments/Reach/Metrics/ReachMeasurementEngine.swift"; sourceTree = SOURCE_ROOT; };
+		2D02C7FB22B4F8F03B378899 /* ReachMetricEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/Assessments/Reach/Metrics/ReachMetricEngine.swift"; sourceTree = SOURCE_ROOT; };
+		8C5D9D3AECDA05AD381BF060 /* ReachFrameValidation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/Assessments/Reach/Models/ReachFrameValidation.swift"; sourceTree = SOURCE_ROOT; };
+		1731AFA6F6E8E5B0545E8787 /* ReachSide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/Assessments/Reach/Models/ReachSide.swift"; sourceTree = SOURCE_ROOT; };
+		4A74966C4F176DE325E31EE7 /* ReachRuleEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/Assessments/Reach/Rules/ReachRuleEngine.swift"; sourceTree = SOURCE_ROOT; };
+		8C23973FF5C25836343F7BF6 /* ConfidenceAggregator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/Core/Confidence/ConfidenceAggregator.swift"; sourceTree = SOURCE_ROOT; };
+		251B5980B3157964E95015A3 /* MHMSJSONExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/Core/Export/MHMSJSONExporter.swift"; sourceTree = SOURCE_ROOT; };
+		6389D0F99EEC31150CFBD946 /* AngleMath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/Core/Geometry/AngleMath.swift"; sourceTree = SOURCE_ROOT; };
+		9304345260BC300C217ECAAE /* CoordinateNormalizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/Core/Geometry/CoordinateNormalizer.swift"; sourceTree = SOURCE_ROOT; };
+		68C517CF3C96903E450E074D /* MHMSAssessmentResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/Core/Models/MHMSAssessmentResult.swift"; sourceTree = SOURCE_ROOT; };
+		D8D61C25053FA512CA0E6E81 /* MHMSConfidenceResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/Core/Models/MHMSConfidenceResult.swift"; sourceTree = SOURCE_ROOT; };
+		88AF28518D83ED24EC46AE2A /* MHMSConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/Core/Models/MHMSConstants.swift"; sourceTree = SOURCE_ROOT; };
+		4B12CF6963BE19B9C604E4F3 /* MHMSFrame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/Core/Models/MHMSFrame.swift"; sourceTree = SOURCE_ROOT; };
+		7585BACA975B35763F86349A /* MHMSLandmark.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/Core/Models/MHMSLandmark.swift"; sourceTree = SOURCE_ROOT; };
+		E5D623AE9B9448DA8DB086FE /* MHMSLandmarkID.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/Core/Models/MHMSLandmarkID.swift"; sourceTree = SOURCE_ROOT; };
+		3E3D40A9FE15DD689C5D6E15 /* MHMSLandmarkSet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/Core/Models/MHMSLandmarkSet.swift"; sourceTree = SOURCE_ROOT; };
+		9755863E456E7261CEE8C46F /* MHMSMeasurement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/Core/Models/MHMSMeasurement.swift"; sourceTree = SOURCE_ROOT; };
+		376C5C20210A75A9B456A66B /* MHMSMetricResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/Core/Models/MHMSMetricResult.swift"; sourceTree = SOURCE_ROOT; };
+		964905787C92503C5DBF9F83 /* MHMSPoint2D.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/Core/Models/MHMSPoint2D.swift"; sourceTree = SOURCE_ROOT; };
+		554CF87296CD1B0DE61FC086 /* MHMSProtocolMetadata.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/Core/Models/MHMSProtocolMetadata.swift"; sourceTree = SOURCE_ROOT; };
+		6EF60446C6B4850528635392 /* CaptureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/Features/Capture/CaptureView.swift"; sourceTree = SOURCE_ROOT; };
+		39FF756A0A2430314915D36F /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/Features/Home/HomeView.swift"; sourceTree = SOURCE_ROOT; };
+		65BCE74D0B8753D9C9D56185 /* ResultsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/Features/Results/ResultsView.swift"; sourceTree = SOURCE_ROOT; };
+		4D7BD755837AA9150E741FC3 /* ReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/Features/Review/ReviewView.swift"; sourceTree = SOURCE_ROOT; };
+		51B10B0A5698B4C320E8A2E5 /* ReachLandmarkMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/Pose/Mapping/ReachLandmarkMapper.swift"; sourceTree = SOURCE_ROOT; };
+		7AF2F734A1DF34DACB68BD46 /* VisionJointName.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/Pose/Mapping/VisionJointName.swift"; sourceTree = SOURCE_ROOT; };
+		E3EB28A5590CC1EC9BDEB275 /* LandmarkOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/Pose/Overlay/LandmarkOverlayView.swift"; sourceTree = SOURCE_ROOT; };
+		261F700E7AAF86AF211A6F69 /* VisionBodyPoseDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MHMSReference/Pose/Vision/VisionBodyPoseDetector.swift"; sourceTree = SOURCE_ROOT; };
+		568C87ADE6195162FC52B0DB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "MHMSReference/Resources/Assets.xcassets"; sourceTree = SOURCE_ROOT; };
+		33E316A14F912E78B83CE734 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "MHMSReference/Resources/Info.plist"; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		424153ED3CD079DB4DB459AF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		518DA81DB9B99529C0C0AEBE = {
+			isa = PBXGroup;
+			children = (
+				1507F349832A04790D3C1273 /* MHMSReference */,
+				547D009064F7C3F13BEF3460 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		547D009064F7C3F13BEF3460 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				84337AD8D27FCD69AF2C4FC2 /* MHMSReference.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1507F349832A04790D3C1273 /* MHMSReference */ = {
+			isa = PBXGroup;
+			children = (
+				3E6B45EA7649242E916FE127 /* AppSession.swift */,
+				30E0C5B1E47FE90FEDB9031C /* MHMSReferenceApp.swift */,
+				8F484B59DCAC018F7F658250 /* ReachResultBuilder.swift */,
+				B2C3D4E5F60718293A4B5C6D /* ReachResultSummary.swift */,
+				F99FAB6CCF5AEC223F1B1A1B /* ReachScoringEngine.swift */,
+				EB2FE97FEEEE8A0674779638 /* ReachFrameValidator.swift */,
+				09D7D9B3CF82BD561D9A14F6 /* ReachMeasurementEngine.swift */,
+				2D02C7FB22B4F8F03B378899 /* ReachMetricEngine.swift */,
+				8C5D9D3AECDA05AD381BF060 /* ReachFrameValidation.swift */,
+				1731AFA6F6E8E5B0545E8787 /* ReachSide.swift */,
+				4A74966C4F176DE325E31EE7 /* ReachRuleEngine.swift */,
+				8C23973FF5C25836343F7BF6 /* ConfidenceAggregator.swift */,
+				251B5980B3157964E95015A3 /* MHMSJSONExporter.swift */,
+				6389D0F99EEC31150CFBD946 /* AngleMath.swift */,
+				9304345260BC300C217ECAAE /* CoordinateNormalizer.swift */,
+				68C517CF3C96903E450E074D /* MHMSAssessmentResult.swift */,
+				D8D61C25053FA512CA0E6E81 /* MHMSConfidenceResult.swift */,
+				88AF28518D83ED24EC46AE2A /* MHMSConstants.swift */,
+				4B12CF6963BE19B9C604E4F3 /* MHMSFrame.swift */,
+				7585BACA975B35763F86349A /* MHMSLandmark.swift */,
+				E5D623AE9B9448DA8DB086FE /* MHMSLandmarkID.swift */,
+				3E3D40A9FE15DD689C5D6E15 /* MHMSLandmarkSet.swift */,
+				9755863E456E7261CEE8C46F /* MHMSMeasurement.swift */,
+				376C5C20210A75A9B456A66B /* MHMSMetricResult.swift */,
+				964905787C92503C5DBF9F83 /* MHMSPoint2D.swift */,
+				554CF87296CD1B0DE61FC086 /* MHMSProtocolMetadata.swift */,
+				6EF60446C6B4850528635392 /* CaptureView.swift */,
+				39FF756A0A2430314915D36F /* HomeView.swift */,
+				65BCE74D0B8753D9C9D56185 /* ResultsView.swift */,
+				4D7BD755837AA9150E741FC3 /* ReviewView.swift */,
+				51B10B0A5698B4C320E8A2E5 /* ReachLandmarkMapper.swift */,
+				7AF2F734A1DF34DACB68BD46 /* VisionJointName.swift */,
+				E3EB28A5590CC1EC9BDEB275 /* LandmarkOverlayView.swift */,
+				261F700E7AAF86AF211A6F69 /* VisionBodyPoseDetector.swift */,
+				568C87ADE6195162FC52B0DB /* Assets.xcassets */,
+				33E316A14F912E78B83CE734 /* Info.plist */,
+			);
+			name = MHMSReference;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E3435DDA2687639586BF0B70 /* MHMSReference */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 326F0C37228F1C0E40007015 /* Build configuration list for PBXNativeTarget "MHMSReference" */;
+			buildPhases = (
+				7A70D71C385290AF96BF1031 /* Sources */,
+				424153ED3CD079DB4DB459AF /* Frameworks */,
+				285BB1C1430063331E9F5DD0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MHMSReference;
+			productName = MHMSReference;
+			productReference = 84337AD8D27FCD69AF2C4FC2 /* MHMSReference.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = DC2473AD5883E329288FAAB1 /* Build configuration list for PBXProject "MHMSReference" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 518DA81DB9B99529C0C0AEBE;
+			productRefGroup = 547D009064F7C3F13BEF3460 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E3435DDA2687639586BF0B70 /* MHMSReference */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		285BB1C1430063331E9F5DD0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6C09F65F9A2B380849488920 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7A70D71C385290AF96BF1031 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D87D0144CF7AB7FFC4045337 /* AppSession.swift in Sources */,
+				EFF54D5BCDA97CD2FE42EAD1 /* MHMSReferenceApp.swift in Sources */,
+				67A5C5D7714A3C6B6A0B9879 /* ReachResultBuilder.swift in Sources */,
+				A1B2C3D4E5F60718293A4B5C /* ReachResultSummary.swift in Sources */,
+				56A82C12D6A156F1E3EAFC8A /* ReachScoringEngine.swift in Sources */,
+				395EF83549CDFB27305CB19E /* ReachFrameValidator.swift in Sources */,
+				6E8FC513887464241963FAFF /* ReachMeasurementEngine.swift in Sources */,
+				0DE8A7D40ECB90E9B473BB9D /* ReachMetricEngine.swift in Sources */,
+				FF2185445BBF2C6F4AB4A002 /* ReachFrameValidation.swift in Sources */,
+				D4CB89E6AE24A551E4263CBF /* ReachSide.swift in Sources */,
+				A7E57576BBB9983AE07AC9AC /* ReachRuleEngine.swift in Sources */,
+				788BFEEA68EC54BB81F3B13E /* ConfidenceAggregator.swift in Sources */,
+				D94FF69F844B6C744282CE52 /* MHMSJSONExporter.swift in Sources */,
+				1F0EC6D1E95CC265DAD819D5 /* AngleMath.swift in Sources */,
+				820ECC4517F26C2614583BD9 /* CoordinateNormalizer.swift in Sources */,
+				03F9456391E6788C93E35C71 /* MHMSAssessmentResult.swift in Sources */,
+				014EA1B6A183C2A608E8E90C /* MHMSConfidenceResult.swift in Sources */,
+				731638527940BE29ED1FAAAF /* MHMSConstants.swift in Sources */,
+				090F4C72F672EA3AD29E6369 /* MHMSFrame.swift in Sources */,
+				551EEEAA1FB4A8607D12A57C /* MHMSLandmark.swift in Sources */,
+				5F4CEEAC3A4A283300624843 /* MHMSLandmarkID.swift in Sources */,
+				AD2D0D50605436A2A5A9CA43 /* MHMSLandmarkSet.swift in Sources */,
+				FB8E23665839001167FFEB8B /* MHMSMeasurement.swift in Sources */,
+				2902DFC8E1D6BB40642B649E /* MHMSMetricResult.swift in Sources */,
+				51D2DA062411F8706A1B6E02 /* MHMSPoint2D.swift in Sources */,
+				2BE89770CDC9F90651555D2C /* MHMSProtocolMetadata.swift in Sources */,
+				CFF6C56EF86A3F7C1CC6E103 /* CaptureView.swift in Sources */,
+				A660BA80E096BE3C8D7C9FD6 /* HomeView.swift in Sources */,
+				218D225546FCA80FCA075342 /* ResultsView.swift in Sources */,
+				DDB28B92EB0CC8A02F89937D /* ReviewView.swift in Sources */,
+				4C6A42A655CC57504AE1F7C0 /* ReachLandmarkMapper.swift in Sources */,
+				A287C2432320F91EDF7DA977 /* VisionJointName.swift in Sources */,
+				1F69BC353CBC002B7321476D /* LandmarkOverlayView.swift in Sources */,
+				C65A78F08B2B42805379AB7D /* VisionBodyPoseDetector.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		DCFB30EAE59D6917CE906371 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GCC_DYNAMIC_NO_PIC = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		37CDDD61FED8A39EEA88C0F9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		ADF9B2668011E455D3D7F21A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MHMSReference/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.mhms.ios.reference;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BA0348D54C7CF6D7F19BE835 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MHMSReference/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.mhms.ios.reference;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		DC2473AD5883E329288FAAB1 /* Build configuration list for PBXProject "MHMSReference" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DCFB30EAE59D6917CE906371 /* Debug */,
+				37CDDD61FED8A39EEA88C0F9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		326F0C37228F1C0E40007015 /* Build configuration list for PBXNativeTarget "MHMSReference" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ADF9B2668011E455D3D7F21A /* Debug */,
+				BA0348D54C7CF6D7F19BE835 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}
